@@ -6,5 +6,5 @@ Here you will find information about the usage and the internal structure of met
 
 [Ok... but what's serialization at all?](https://github.com/cherrywoods/swift-meta-serialization/wiki/Serialization)
 
-[Usage of meta serialization](https://github.com/cherrywoods/swift-meta-serialization/wiki/Usage-of-meta-serialization)
+[Using MetaSerialization](https://github.com/cherrywoods/swift-meta-serialization/wiki/Usage-of-meta-serialization)
 

@@ -1,4 +1,4 @@
-Welcome to the swift-meta-serialization wiki
+Welcome To The swift-meta-serialization Wiki
 ============================================
 
 **This page currently gets restructured.**
@@ -15,3 +15,15 @@ Here you will find information about the usage and the internal structure of met
 
 ## This will be the new version
 
+Description Of A Complete Encoding And Decoding Process
+-------------------------------------------------------
+
+This section describes a whole encoding and decoding process of an [example implementation](https://github.com/cherrywoods/meta-serialization-example) of MetaSerialization for the the 🚂 serialization format (a self invented useless serialization format).
+- [ ] Links...
+
+Components Reference
+--------------------
+This section lists the documentation pages for the single components of MetaSerialization,
+that are also referenced during the description of a complete encoding and decoding process.
+
+- [ ] Links...

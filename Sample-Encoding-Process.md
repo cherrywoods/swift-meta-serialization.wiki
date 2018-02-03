@@ -31,8 +31,9 @@ Therefor the example call hierarchy starts:
 ```
 -> + 🚂Serialization().encode(train)
    + -> provideNewEncoder()
-   + -> .encode(value = train)
+   + -> .encode(train)
 ```
+(The real attribute names are replaced by the name of the variable, that was passed to them for better understanding. E.g. encode(train) is actually encode(value))
 
 `provideNewEncoder()` needs to be implemented by the user. 
 
@@ -50,19 +51,23 @@ All implementations need to replace 🚂Translator by their own implementation o
 We will see in a minute what Translator is doing.
 
 The constructor of MetaEncoder optionally takes two more arguments:
- * a `[CodingKey]` "coding path" that is part of the Codable environment and is used to detect invalid encoding code (TODO: Add link for that) and for debugging purposes. The default value is an empty array (and this value is perfectly fine).
+ * a `[CodingKey]` "coding path" that is part of the Codable environment. It is used to detect [illegal encoding code](https://github.com/cherrywoods/swift-meta-serialization/wiki/Illegal-Encoding-or-Decoding-Behaviours) and for debugging purposes. The default value is an empty array.
  * a `[CodingUserInfoKey : Any]` "user info" whose purpose is "[...] providing context during encoding and decoding." (https://developer.apple.com/documentation/swift/codinguserinfokey). The default value is an empty dictionary.
 
-The constructor just sets it's field to the given values.
+The constructor just sets it's properties to the given values.
+The codingPath property is actually a computed property.
+The constructor instead creates a new `CodingStack` with the given coding path and set's the stack property.
+
+The `CodingStack` manages the created metas and is therefor an important part of the MetaEncoder. 
+It also manages the coding path and detect invalid encoding code. See [the CodingStack reference](https://github.com/cherrywoods/swift-meta-serialization/wiki/CodingStack-Reference/) for detailed information about the coding stack.
 ```
 -> + 🚂Serialization().encode(train)
    + -> + provideNewEncoder()
    |    - -> MetaEncoder(translator: 🚂Translator())
    - -> + .encode(train)
 ```
-(The real attribute names are replaced by the name of the variable, that was passed to them for better understanding. E.g. encode(train) is actually encode(value))
 
-So this is pure boring initialisation code. 
+So this was pure boring initialisation code. 
 The real encoding code starts with the call of `encode(value)` on the newly created `MetaEncoder`.
 
 # MetaEncoders encode method
@@ -80,4 +85,4 @@ The encode method of MetaEncoder calls two further methods of MetaEncoder.
 
 The first method is `wrap(value)`. This method already contains key functionality of MetaSerialization. 
 It detects values that are directly supported by the current Translator (TODO: add link) implementation. 
-If a value isn't directly supported, wrap calls `encode(to: )` (from Encodable) on the given value.
+If a value isn't directly supported, wrap calls `encode(to: )` (from Encodable) on the given value. Because it is called more than once during this sample process it has [it's own page](https://github.com/cherrywoods/swift-meta-serialization/wiki/wrap(_)-Function-of-MetaEncoder)

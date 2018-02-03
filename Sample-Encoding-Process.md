@@ -34,8 +34,6 @@ Therefor the example call hierarchy starts:
    + -> .encode(value = train)
 ```
 
-## Initialisation step
-
 `provideNewEncoder()` needs to be implemented by the user. 
 
 The example implements it this way: 
@@ -67,7 +65,7 @@ The constructor just sets it's field to the given values.
 So this is pure boring initialisation code. 
 The real encoding code starts with the call of `encode(value)` on the newly created `MetaEncoder`.
 
-## Beginning of Encoding
+# MetaEncoders encode method
 
 ```
 ... 

@@ -58,8 +58,6 @@ If this is true, pop the new meta and return it.
 If there was no meta pushed, the documentation of Encodable specifies that a empty keyed container should be returned instead (see [here](https://developer.apple.com/documentation/swift/encodable/2893603-encode)). 
 ```swift
 } else {
-   
-   return translator.keyedContainerMeta()
-            
+   return translator.keyedContainerMeta()     
 }
 ```

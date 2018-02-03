@@ -76,6 +76,8 @@ The real encoding code starts with the call of `encode(value)` on the newly crea
 
 The encode method of MetaEncoder calls two further methods of MetaEncoder.
 
-The first method is wrap(value). This method already contains key functionality of MetaSerialization. 
-It detects values that are directly supported by the current Translator implementation. 
-If a value isn't directly supported, wrap calls encode(to: ) (from Encodable) on the given value.
+## wrap
+
+The first method is `wrap(value)`. This method already contains key functionality of MetaSerialization. 
+It detects values that are directly supported by the current Translator (TODO: add link) implementation. 
+If a value isn't directly supported, wrap calls `encode(to: )` (from Encodable) on the given value.

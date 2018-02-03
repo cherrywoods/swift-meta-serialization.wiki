@@ -21,6 +21,7 @@ Description Of A Complete Encoding And Decoding Process
 This section describes a whole encoding and decoding process of an [example implementation](https://github.com/cherrywoods/meta-serialization-example) of MetaSerialization for the the 🚂 serialization format (a self invented useless serialization format).
 
 The section includes the whole call hierarchy of a typical encoding process with the Codable environment and MetaSerialization.
+- [Sample Encoding Process](https://github.com/cherrywoods/swift-meta-serialization/wiki/Sample-Encoding-Process)
 - [ ] Links...
 
 Components Reference

@@ -22,7 +22,7 @@ Returning nil means, in both methods, that you do not support a type directly.
 Directly supported types are types that they are some kind of "primitives" in your serialization format. 
 For JSON, these types would be Bool, all Ints, Double and Float, String and the nil value. Additionally Data and Date may be seen as such primitives. 
 
-You also set the actual Meta implementations for these specific types. 
+You also set the actual [Meta](https://github.com/cherrywoods/swift-meta-serialization/wiki/Meta-Reference) implementations for these specific types. 
 
 There are two more methods for this purpose: `keyedContainerMeta()` and `unkeyedContainerMeta()`. 
 With these methods you can set the `Meta` implementations used for keyed and unkeyed containers. 

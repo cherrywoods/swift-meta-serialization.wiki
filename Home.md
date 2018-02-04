@@ -15,6 +15,8 @@ Here you will find information about the usage and the internal structure of met
 
 ## This will be the new version
 
+- [ ] Guide to Using MetaSerialization
+
 Description Of A Complete Encoding And Decoding Process
 -------------------------------------------------------
 
@@ -22,7 +24,7 @@ This section describes a whole encoding and decoding process of an [example impl
 
 The section includes the whole call hierarchy of a typical encoding process with the Codable environment and MetaSerialization.
 - [Sample Encoding Process](https://github.com/cherrywoods/swift-meta-serialization/wiki/Sample-Encoding-Process)
-- [ ] Links...
+- [Sample Decoding Process](https://github.com/cherrywoods/swift-meta-serialization/wiki/Sample-Decoding-Process)
 
 Components Reference
 --------------------

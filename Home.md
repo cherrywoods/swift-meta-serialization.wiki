@@ -16,6 +16,7 @@ Here you will find information about the usage and the internal structure of met
 ## This will be the new version
 
 - [ ] Guide to Using MetaSerialization
+- ["Illegal" Encoding or Decoding Code](https://github.com/cherrywoods/swift-meta-serialization/wiki/Illegal-Encoding-or-Decoding-Behaviours)
 
 Description Of A Complete Encoding And Decoding Process
 -------------------------------------------------------

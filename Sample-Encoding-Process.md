@@ -23,9 +23,7 @@ Start Of The Encoding Process
 =============================
 
 The encoding process start with the call of either: `🚂Serialization().encode(train)` 
-or `String(encoding: train) as 🚂`. 
-
-- [ ] link to reference of Serialization and Representation.
+or `String(encoding: train) as 🚂`. You can find more details about those two different ways of encoding [here](https://github.com/cherrywoods/swift-meta-serialization/wiki/Frontend-Blueprints).
 
 The default implementations of these functions contain in essence the same code: `provideNewEncoder().encode(value)`.
 

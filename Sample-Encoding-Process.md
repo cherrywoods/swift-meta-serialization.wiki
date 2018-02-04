@@ -41,13 +41,11 @@ The example implements it this way:
 ``` swift
 return MetaEncoder(translator: 🚂Translator())
 ```
-A new [MetaEncoder](https://github.com/cherrywoods/swift-meta-serialization/wiki/MetaEncoder-Reference) instance is created with an instance of the custom implementation of the key protocol of MetaSerialization: the Translator.
-- [ ] link to reference of Translator
+A new [MetaEncoder](https://github.com/cherrywoods/swift-meta-serialization/wiki/MetaEncoder-Reference) instance is created with an instance of the custom implementation of the key protocol of MetaSerialization: the [Translator](https://github.com/cherrywoods/swift-meta-serialization/wiki/Translator-Reference).
 
 This code will be pretty the same in all implementations. 
 If a implementations uses it's own Encoder it needs to create a new instance of that type here.
 All implementations need to replace 🚂Translator by their own implementation of Translator.
-- [ ] link to reference of Translator.
 We will see in a minute what Translator is doing.
 
 The constructor of MetaEncoder optionally takes two more arguments:

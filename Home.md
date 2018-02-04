@@ -38,4 +38,5 @@ that are also referenced during the description of a complete encoding and decod
 - [CodingStack](https://github.com/cherrywoods/swift-meta-serialization/wiki/CodingStack-Reference)
 - [MetaEncoder](https://github.com/cherrywoods/swift-meta-serialization/wiki/MetaEncoder-Reference)
 - [Meta](https://github.com/cherrywoods/swift-meta-serialization/wiki/Meta-Reference)
+- [Serialization and Representation](https://github.com/cherrywoods/swift-meta-serialization/wiki/Frontend-Blueprints)
 - [Translator](https://github.com/cherrywoods/swift-meta-serialization/wiki/Translator-Reference)

@@ -31,4 +31,6 @@ Components Reference
 This section lists the documentation pages for the single components of MetaSerialization,
 that are also referenced during the description of a complete encoding and decoding process.
 
+- [CodingStack](https://github.com/cherrywoods/swift-meta-serialization/wiki/CodingStack-Reference)
+- [MetaEncoder](https://github.com/cherrywoods/swift-meta-serialization/wiki/MetaEncoder-Reference)
 - [ ] Links...

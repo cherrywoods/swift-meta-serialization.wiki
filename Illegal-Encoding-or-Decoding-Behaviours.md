@@ -77,4 +77,4 @@ This error should really be rare. It will also only ever occur when you use the 
 You may of course use those methods, but if any entity somehow manages to request two different containers (what should actually be prevented anyway, see above) or the (de|en)coding code of one of your properties values was interrupted, but your code ran on. It should be rare. It's rather an error that may occur if a serialization library uses it's own implementations for (De|En)codingContainers. 
 
 - [ ] if you managed to do those "illegal" things, please open an issue/pull request
-- [ ] if you have an idea where Case 2:... would fit better, please open a pull request
+- [ ] have you an idea where Case 2 would fit better? 

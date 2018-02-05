@@ -14,12 +14,14 @@ If your program crashes with one of the following descriptions (case 1):
 
 you may have done something wrong. 
 
-There are two more descriptions that can also indicate wrong de/encoding code (case2):
+You may also have done something wrong, if you catch a CodingStack.StackError (also case 1).
+
+There are two more descriptions that can also indicate wrong de/encoding code (case 2):
 > ReferencingEncoder deinitalized holding multiple containers
 
 > ReferencingDecoder deinitalized holding multiple containers
 
-However, those crashes should be rare and will only occur if you use the `superDecoder`/`superEncoder` methods (from Keyed(De|En)codingContainer, Unkeyed(De|En)codingContainer and SingleValue(De|En)codingContainer) and then do something you should not do.
+However, those crashes should be rare and will only occur if you use the `superDecoder`/`superEncoder` methods (from Keyed(De|En)codingContainer and Unkeyed(De|En)codingContainer) and then do something you should not do.
 
 Case 1: "(Requested|Tried to encode) a second (container|value) at the same coding path"
 ========================================================================================

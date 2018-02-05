@@ -15,7 +15,7 @@ Here you will find information about the usage and the internal structure of met
 
 ## This will be the new version
 
-- [ ] Guide to Using MetaSerialization
+- [ ] Better guide to using MetaSerialization
 - [What is serialization at all?](https://github.com/cherrywoods/swift-meta-serialization/wiki/Serialization)
 - [Why does this framework exist?](https://github.com/cherrywoods/swift-meta-serialization/wiki/The-Problem)
 - [Using MetaSerialization](https://github.com/cherrywoods/swift-meta-serialization/wiki/Usage-of-meta-serialization)
